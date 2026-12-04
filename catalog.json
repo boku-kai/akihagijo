@@ -1,0 +1,25 @@
+{
+ "id": "w080",
+ "title": "秋萩帖",
+ "yomi": "あきはぎじょう",
+ "aliases": [],
+ "writer": "伝小野道風",
+ "writerYomi": "でん おののとうふう",
+ "script": "仮名・草書",
+ "era": "平安",
+ "country": "日本",
+ "witnesses": [
+  {
+   "name": "秋萩帖",
+   "kind": "",
+   "holder": "",
+   "source": "kana-meiseki",
+   "url": "https://commons.wikimedia.org/wiki/File:NDL1144806_%E3%81%8B%E3%81%AA%E5%90%8D%E8%B9%9F%E5%85%A8%E9%9B%86_%E7%AC%AC10.pdf",
+   "images": "",
+   "rights": "",
+   "credit": "",
+   "note": "",
+   "checked": true
+  }
+ ]
+}
